@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23T01:52:29.574266Z",
+  "generated_at": "2026-11-29T17:59:28.424198Z",
   "sources": [
     "ABPS",
     "FEPA News",
@@ -7,7 +7,7 @@
     "NAPEX",
     "Queensland Stamp & Coin Show"
   ],
-  "count": 25,
+  "count": 26,
   "items": [
     {
       "title": "Queensland Stamp & Coin Show (QSACS)",
@@ -199,6 +199,17 @@
     {
       "title": "MULTILATERALE 2027",
       "url": "https://fepanews.com/event/multilaterale-2027/",
+      "start": "2027-10-28",
+      "end": "2027-10-30",
+      "venue": "Messe-Ulm, Ulm, Germany",
+      "description": "",
+      "image": "images/news-placeholder.svg",
+      "source": "FEPA News",
+      "source_url": "https://fepanews.com/"
+    },
+    {
+      "title": "Internationale Briefmarken-Börse Ulm 2027",
+      "url": "https://fepanews.com/event/internationale-briefmarken-borse-ulm-2027/",
       "start": "2027-10-28",
       "end": "2027-10-30",
       "venue": "Messe-Ulm, Ulm, Germany",
