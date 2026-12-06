@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T17:59:28.424198Z",
+  "generated_at": "2026-12-06T00:18:29.693364Z",
   "sources": [
     "ABPS",
     "FEPA News",
@@ -7,7 +7,7 @@
     "NAPEX",
     "Queensland Stamp & Coin Show"
   ],
-  "count": 26,
+  "count": 25,
   "items": [
     {
       "title": "Queensland Stamp & Coin Show (QSACS)",
@@ -30,17 +30,6 @@
       "image": "images/news-placeholder.svg",
       "source": "ABPS",
       "source_url": "https://www.abps.org.uk/"
-    },
-    {
-      "title": "MONACOPHIL 2026",
-      "url": "https://fepanews.com/event/monacophil-2026/",
-      "start": "2026-12-03",
-      "end": "2026-12-05",
-      "venue": "Monte Carlo, Monte Carlo, Monaco",
-      "description": "",
-      "image": "images/news-placeholder.svg",
-      "source": "FEPA News",
-      "source_url": "https://fepanews.com/"
     },
     {
       "title": "APATIN 2026",
