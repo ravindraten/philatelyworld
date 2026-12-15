@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T02:39:21.462140Z",
+  "generated_at": "2026-12-15T15:30:00.021321Z",
   "sources": [
     "ABPS",
     "FEPA News",
@@ -21,15 +21,15 @@
       "source_url": "https://www.qldstampandcoinshow.com/"
     },
     {
-      "title": "PHILATAIPEI 2026",
-      "url": "https://taipei2026.post.gov.tw/taipei2026/en/index.jsp?ID=1403690934606",
+      "title": "PHILATAIPEI World Stamp Exhibition",
+      "url": "https://taipei2026.post.gov.tw",
       "start": "2026-11-19",
       "end": "2026-11-24",
-      "venue": "Taipei",
-      "description": "A specialised FIP exhibition. World Stamp Championship.",
+      "venue": "Taipei City, Taiwan",
+      "description": "FIP Patronage World Stamp Exhibition",
       "image": "images/news-placeholder.svg",
-      "source": "ABPS",
-      "source_url": "https://www.abps.org.uk/"
+      "source": "APS",
+      "source_url": "https://stamps.org/"
     },
     {
       "title": "APATIN 2026",
