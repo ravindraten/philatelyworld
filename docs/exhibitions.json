@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T15:30:00.021321Z",
+  "generated_at": "2026-12-20T12:40:22.860950Z",
   "sources": [
     "ABPS",
     "FEPA News",
@@ -7,7 +7,7 @@
     "NAPEX",
     "Queensland Stamp & Coin Show"
   ],
-  "count": 25,
+  "count": 24,
   "items": [
     {
       "title": "Queensland Stamp & Coin Show (QSACS)",
@@ -19,17 +19,6 @@
       "image": "images/news-placeholder.svg",
       "source": "Queensland Stamp & Coin Show",
       "source_url": "https://www.qldstampandcoinshow.com/"
-    },
-    {
-      "title": "PHILATAIPEI World Stamp Exhibition",
-      "url": "https://taipei2026.post.gov.tw",
-      "start": "2026-11-19",
-      "end": "2026-11-24",
-      "venue": "Taipei City, Taiwan",
-      "description": "FIP Patronage World Stamp Exhibition",
-      "image": "images/news-placeholder.svg",
-      "source": "APS",
-      "source_url": "https://stamps.org/"
     },
     {
       "title": "APATIN 2026",
