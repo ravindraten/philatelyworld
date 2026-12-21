@@ -1,5 +1,16 @@
 const blogPosts = [
     {
+        name: "#NFTimbre10: Philaposte × GOBELINS Paris Reinvent the Holiday Stamp",
+        year: "2026",
+        country: "France",
+        desc: "Philaposte teams up with GOBELINS Paris for #NFTimbre10 — four numbered Holiday Season crypto stamps (La piste de danse, Le renne, Le flocon d'hiver, Le bonhomme de neige) on sale December 8 at 9:30 am, plus a complete Pack and an exclusive bonus NFT.",
+        folder: "nftimbre10",
+        customImage: "images/blog/nftimbre10/stamp101.png",
+        imageCount: 7,
+        url: "blog/nftimbre10-gobelins-holiday-stamps.html",
+        isBlog: true
+    },
+    {
         name: "Hungary 2025 Rubik's Cube 50th Anniversary Stamps: A Stamp Set You Can Fold into a Cube",
         year: "2025",
         country: "Hungary",
