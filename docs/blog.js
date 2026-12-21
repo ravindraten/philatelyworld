@@ -1,5 +1,16 @@
 const blogPosts = [
     {
+        name: "Luxembourg 2026 Christmas Stamps: The World's First DIY Embroiderable Stamps",
+        year: "2026",
+        country: "Luxembourg",
+        desc: "Post Luxembourg's 2026 Christmas Stag and Snowflake stamps have pre-punched holes you can thread yourself — the world's first DIY self-embroidery stamps, issued 17 November 2026, plus a First Day Cover.",
+        folder: "luxembourg-noel-2026",
+        customImage: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEglQ0gcAoRAjdS__U9dv25qId85KvM3SOzw3tLAl7qZIBONRo_6YzsIByJebm1oyt7qby-HMPqzhhVt-xFCb-pRbKcSyrZ8V7XX9LfX69K_T0FfhH-1GQ5FcMpwJCZrQT0YS_F1ADvy8f-YDa7JYD25xqN0XEs8_07-JlzMgDLTxndqQJRMQadreSndOqhI/s810/luxembourg%202026%20stag%20snow%20flake.jpg",
+        imageCount: 9,
+        url: "blog/luxembourg-2026-christmas-embroidered-stamps.html",
+        isBlog: true
+    },
+    {
         name: "#NFTimbre10: Philaposte × GOBELINS Paris Reinvent the Holiday Stamp",
         year: "2026",
         country: "France",

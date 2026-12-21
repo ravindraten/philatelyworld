@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://philatelyworld.in/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -26,13 +26,13 @@
   </url>
   <url>
     <loc>https://philatelyworld.in/philatelic-news.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://philatelyworld.in/philatelic-exhibitions.html</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
@@ -860,25 +860,25 @@
   </url>
   <url>
     <loc>https://philatelyworld.in/item/RN4194/</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://philatelyworld.in/item/RN4195/</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://philatelyworld.in/item/RN4196/</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://philatelyworld.in/item/RN4197/</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -890,19 +890,19 @@
   </url>
   <url>
     <loc>https://philatelyworld.in/item/RN4199/</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://philatelyworld.in/item/RN4200/</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://philatelyworld.in/item/RN4201/</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -968,13 +968,13 @@
   </url>
   <url>
     <loc>https://philatelyworld.in/item/RN4212/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://philatelyworld.in/item/RN4213/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1177,12 +1177,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://philatelyworld.in/blog/nftimbre10-gobelins-holiday-stamps.html</loc>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://philatelyworld.in/blog/decemberzegels-2026-efteling-postnl.html</loc>
     <lastmod>2026-11-09</lastmod>
     <changefreq>monthly</changefreq>
@@ -1369,6 +1363,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://philatelyworld.in/blog/luxembourg-2026-christmas-embroidered-stamps.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://philatelyworld.in/blog/luxembourg-3d-block-grand-duke-guillaume.html</loc>
     <lastmod>2026-09-12</lastmod>
     <changefreq>monthly</changefreq>
@@ -1383,6 +1383,12 @@
   <url>
     <loc>https://philatelyworld.in/blog/miniature-sheets-India.html</loc>
     <lastmod>2026-04-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://philatelyworld.in/blog/nftimbre10-gobelins-holiday-stamps.html</loc>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
