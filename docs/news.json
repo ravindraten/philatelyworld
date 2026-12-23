@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T10:29:53.268143Z",
+  "generated_at": "2026-12-23T19:10:04.568821Z",
   "sources": [
     "Canadian Stamp News",
     "Commonwealth Stamps",
@@ -26,6 +26,24 @@
   ],
   "count": 197,
   "items": [
+    {
+      "title": "AMSIPEX-27 in February",
+      "url": "https://fepanews.com/amsipex-27-in-february/",
+      "description": "",
+      "image": "https://fepanews.com/wp-content/uploads/2026/12/amsipex-27-800a.jpg",
+      "source": "FEPA News (Website)",
+      "source_url": "https://fepanews.com/website-links/",
+      "published": "2026-12-23T19:31:00Z"
+    },
+    {
+      "title": "Winged messengers from heaven in philately",
+      "url": "https://www.briefmarken.de/en/briefmarken-sammeln/neuigkeiten/2822-gefluegelte-himmelsboten-in-der-philatelie",
+      "description": "For more than two thousand years, angels have occupied a special place in the European imagination. Posing the space between divine beings and human form, they have permeated theology, folklore, and art history. Their appearance has changed over the centuries…",
+      "image": "images/news-placeholder.svg",
+      "source": "MICHEL News",
+      "source_url": "https://www.briefmarken.de/en/briefmarken-sammeln/neuigkeiten",
+      "published": "2026-12-23T10:31:34Z"
+    },
     {
       "title": "The little Christmas seals that helped save lives",
       "url": "https://canadianstampnews.com/the-little-christmas-seals-that-helped-save-lives/",
@@ -317,7 +335,7 @@
     {
       "title": "Europe's Christmas markets, featured on postage stamps since 1971",
       "url": "https://www.briefmarken.de/en/briefmarken-sammeln/neuigkeiten/2820-europas-weihnachtsmaerkte-seit-1971-auf-briefmarken",
-      "description": "Die erste Briefmarke der europäischen Motivreihe mit bedeutenden regionalen Weihnachtsmärkten erschien nach MICHEL Online-Katalog am 10. November 1971 in Schweden. Diese MiNr. 729 gehörte zu einer Fünferserie in Markenheftchen mit schwedischen…",
+      "description": "The first stamp in the European series featuring important regional Christmas markets was issued after MICHEL Online catalog dated November 10, 1971, in Sweden. This stamp, MiNr. 729, belonged to a series of five stamps in booklets depicting Swedish Christmas…",
       "image": "images/news-placeholder.svg",
       "source": "MICHEL News",
       "source_url": "https://www.briefmarken.de/en/briefmarken-sammeln/neuigkeiten",
@@ -457,6 +475,15 @@
       "source": "Philaquely Moi",
       "source_url": "http://philaquelymoi.blogspot.com/",
       "published": "2026-12-10T12:43:47Z"
+    },
+    {
+      "title": "120 years of charity stamps in the Netherlands",
+      "url": "https://www.briefmarken.de/en/briefmarken-sammeln/neuigkeiten/2821-120-jahre-wohltaetigkeitsmarken-in-den-niederlanden",
+      "description": "The Dutch charity stamps are celebrating their 120th anniversary this December. The first series, issued on December 21, 1906, to benefit the fight against tuberculosis, marked the beginning of a long tradition. It was followed in 1923 by the artistic designs…",
+      "image": "images/news-placeholder.svg",
+      "source": "MICHEL News",
+      "source_url": "https://www.briefmarken.de/en/briefmarken-sammeln/neuigkeiten",
+      "published": "2026-12-10T10:30:06Z"
     },
     {
       "title": "3029. 🇧🇳🇬🇧 Brunei University Commemoration And Another Royal Mail Sheet.",
@@ -873,15 +900,6 @@
       "published": "2026-11-30T22:33:56Z"
     },
     {
-      "title": "FEPA is Pleased to Announce the Winner of the FEPA “Philately Forward” Competition!",
-      "url": "https://fepanews.com/fepa-is-pleased-to-announce-the-winner-of-the-fepa-philately-forward-competition/",
-      "description": "",
-      "image": "https://fepanews.com/wp-content/uploads/2026/11/philately_forward_report.jpg",
-      "source": "FEPA News (Website)",
-      "source_url": "https://fepanews.com/website-links/",
-      "published": "2026-11-30T12:07:00Z"
-    },
-    {
       "title": "AUSVIPEX 2026 : Indian Winners",
       "url": "https://rainbowstampclub.blogspot.com/2026/11/ausvipex-2026-indian-winners.html",
       "description": "AUSVIPEX 2026 Results of Indian Exhibitors 1.Sushil Mehra 2. Gauresh Mehra 3. Dr Bibhudutta Mishra Congratulations !!",
@@ -1206,15 +1224,6 @@
       "published": "2026-10-14T09:03:00Z"
     },
     {
-      "title": "IBRA 2028: World of Philately in Ulm",
-      "url": "https://www.briefmarken.de/en/briefmarken-sammeln/neuigkeiten/2809-ibra-2028-welt-der-philatelie-in-ulm",
-      "description": "With the motto \"Encounter the world of philately,\" IBRA 2028 is already generating buzz. A new information flyer provides a comprehensive first look at the international stamp exhibition, scheduled to take place from October 26 to 29, 2028, at the Ulm Trade…",
-      "image": "images/news-placeholder.svg",
-      "source": "MICHEL News",
-      "source_url": "https://www.briefmarken.de/en/briefmarken-sammeln/neuigkeiten",
-      "published": "2026-10-14T07:42:55Z"
-    },
-    {
       "title": "150 years of seed research in Poland",
       "url": "https://www.poczta-polska.pl/en/walory-filatelistyczne/129986/150-lat-badan-nasion-w-polsce-5/",
       "description": "New stamp issue from Poczta Polska (Series).",
@@ -1249,15 +1258,6 @@
       "source": "Poczta Polska",
       "source_url": "https://www.poczta-polska.pl/en/dla-ciebie/filatelistyka/nowosci/znaczki/",
       "published": "2026-10-09T00:00:00Z"
-    },
-    {
-      "title": "70 years ago: The Schumann error of the GDR",
-      "url": "https://www.briefmarken.de/en/briefmarken-sammeln/neuigkeiten/2807-vor-70-jahren-schumann-irrtum-der-ddr",
-      "description": "The musician and composer Robert Schumann is considered one of the central figures of German Romanticism. He was born in Zwickau in 1810 and initially aspired to a career as a concert pianist. A serious injury to his right hand put an end to these ambitions…",
-      "image": "images/news-placeholder.svg",
-      "source": "MICHEL News",
-      "source_url": "https://www.briefmarken.de/en/briefmarken-sammeln/neuigkeiten",
-      "published": "2026-10-07T07:41:43Z"
     },
     {
       "title": "100th anniversary of the birth of Professor Krzysztof Skubiszewski (1926-2010)",
