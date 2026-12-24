@@ -1,6 +1,18 @@
 // 1. STAMP DATABASE
 const stamps = [
     {
+        name: "105 odd shaped stamps from around the world.",
+        country: "World",
+        year: "<b>Year</b>: various",
+        priceINR: 499,
+        isSoldOut: false,
+        freeTrackedShipping: false,
+        freeLetterPostShipping: true,
+        folder: "D152",
+        imageCount: 4,
+        //blogUrl: "/blog/german-empire-travelled-covers.html",
+        desc: "RN4214: 105 different triangle shaped stamps from around the world. What you see is what you get."
+    }, {
         name: "Europe various, MNH stamp sheet collection. Rs.99 per sheet.",
         country: "Europe",
         year: "<b>Year</b>: various",
