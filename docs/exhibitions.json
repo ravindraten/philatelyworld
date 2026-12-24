@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T12:40:22.860950Z",
+  "generated_at": "2026-12-24T18:58:53.120054Z",
   "sources": [
     "ABPS",
     "FEPA News",
@@ -7,7 +7,7 @@
     "NAPEX",
     "Queensland Stamp & Coin Show"
   ],
-  "count": 24,
+  "count": 22,
   "items": [
     {
       "title": "Queensland Stamp & Coin Show (QSACS)",
@@ -131,17 +131,6 @@
       "source_url": "https://fepanews.com/"
     },
     {
-      "title": "Fila Tica 2027",
-      "url": "https://filatelia-interamericana.com/filatica-2027-costa-rica-sera-sede-de-la-filatelia-continental/",
-      "start": "2027-09-01",
-      "end": "2027-09-30",
-      "venue": "Costa Rica",
-      "description": "FIAF Sponsored Exhibition",
-      "image": "images/news-placeholder.svg",
-      "source": "APS",
-      "source_url": "https://stamps.org/"
-    },
-    {
       "title": "NORDIA 2027",
       "url": "https://fepanews.com/event/nordia-2027/",
       "start": "2027-09-10",
@@ -151,17 +140,6 @@
       "image": "images/news-placeholder.svg",
       "source": "FEPA News",
       "source_url": "https://fepanews.com/"
-    },
-    {
-      "title": "Palmpex 2027",
-      "url": "https://nzpf.org.nz/exhibitions/palmpex27/",
-      "start": "2027-10-01",
-      "end": "2027-10-03",
-      "venue": "New Zealand",
-      "description": "New Zealand national stamp exhibition organized by the Manawatu Philatelic Society (not FIP or FIAF) . Barber Hall on Waldegrave Street in Palmerston North, New Zealand",
-      "image": "images/news-placeholder.svg",
-      "source": "APS",
-      "source_url": "https://stamps.org/"
     },
     {
       "title": "BELGRADE 2027 (POSTPONED)",
@@ -257,7 +235,7 @@
       "start": "2028-09-08",
       "end": "2028-09-10",
       "venue": "Hämeenlinna, , Finland",
-      "description": "FIP Patronage World Stamp Exhibition",
+      "description": "",
       "image": "images/news-placeholder.svg",
       "source": "FEPA News",
       "source_url": "https://fepanews.com/"
