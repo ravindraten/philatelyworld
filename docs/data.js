@@ -1,6 +1,18 @@
 // 1. STAMP DATABASE
 const stamps = [
     {
+        name: "Many used stamps from different european countries.(Dead countries)",
+        country: "World",
+        year: "<b>Year</b>: various",
+        priceINR: 999,
+        isSoldOut: false,
+        freeTrackedShipping: false,
+        freeLetterPostShipping: true,
+        folder: "D153",
+        imageCount: 14,
+        //blogUrl: "/blog/german-empire-travelled-covers.html",
+        desc: "RN4215: Many stamps from around european countries. What you see is what you get."
+    }, {
         name: "105 odd shaped stamps from around the world.",
         country: "World",
         year: "<b>Year</b>: various",
