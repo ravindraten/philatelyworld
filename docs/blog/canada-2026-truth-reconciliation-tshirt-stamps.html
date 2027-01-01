@@ -522,6 +522,22 @@
             opacity: 1;
             visibility: visible;
         }
+    
+        /* blog-cta-theme: CTA buttons matched to the callout palette */
+        .cta-btn, .cta-btn-secondary, .cta-btn-gold,
+        a.cta-btn, a.cta-btn-secondary, a.cta-btn-gold {
+            background: linear-gradient(135deg, #fffaf0, #f7eddd) !important;
+            color: #6b5310 !important;
+            border: 1px solid var(--gold) !important;
+            border-left: 4px solid var(--gold) !important;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12) !important;
+        }
+        .cta-btn:hover, .cta-btn-secondary:hover, .cta-btn-gold:hover,
+        a.cta-btn:hover, a.cta-btn-secondary:hover, a.cta-btn-gold:hover {
+            background: linear-gradient(135deg, #fffaf0, #f7eddd) !important;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.16) !important;
+        }
     </style>
 
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-0K58TP8LVP"></script>

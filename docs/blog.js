@@ -164,7 +164,7 @@ const blogPosts = [
         country: "Switzerland",
         desc: "On 3 September 2026, Swiss Post issued a delightfully whimsical miniature sheet starring Shaun the Sheep.",
         folder: "ShauntheSheep",
-        customImage: "https://apis.shop.post.ch/medias/sys_master/images/h56/hd9/11277789495326/380Wx380H_Default-WorkingFormat_886533/380Wx380H-Default-WorkingFormat-886533.png",
+        customImage: "https://www.post.ch/-/media/portal-opp/k/bilder/briefmarkenausgabe/briefmarkenausgabe-2026/briefmarkenausgabe-2026-3/shaun-das-schaf-marken-1872x1053.jpeg?vs=1",
         imageCount: 1,
         url: "blog/switzerland-2026-shaun-the-sheep-glow-stamp.html",
         isBlog: true

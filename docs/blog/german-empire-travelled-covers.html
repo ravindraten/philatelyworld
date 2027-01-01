@@ -445,7 +445,21 @@
       opacity: 1;
       visibility: visible;
     }
-  </style>
+  
+        /* blog-cta-theme: CTA buttons matched to the page palette */
+        .cta-btn, a.cta-btn {
+            background: var(--paper-light, #F8F2E4) !important;
+            color: var(--ink, #241E19) !important;
+            border: 1px solid var(--sepia) !important;
+            border-left: 4px solid var(--sepia) !important;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12) !important;
+        }
+        .cta-btn:hover, a.cta-btn:hover {
+            background: var(--paper-light, #F8F2E4) !important;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.16) !important;
+        }
+    </style>
 
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-0K58TP8LVP"></script>
   <script>
