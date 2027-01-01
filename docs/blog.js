@@ -1,5 +1,16 @@
 const blogPosts = [
     {
+        name: "Germany 2027 Lucky Luke Stamps: 80 Years of the Man Who Shoots Faster Than His Shadow",
+        year: "2027",
+        country: "Germany",
+        desc: "Deutsche Post celebrates 80 years of Lucky Luke with a limited special edition — 10-sheets, a 4-block and a 100-stamp box, all valid for the new €1.15 standard letter rate from January 2027.",
+        folder: "lucky-luke-germany-2027",
+        customImage: "https://shop.deutschepost.de/MEDIA/PROD_ProductCatalog/efim4040085_261126_DP_Kategorie_Header_LuckyLuke_1570x500px.jpg",
+        imageCount: 1,
+        url: "blog/lucky-luke-germany-2027-stamps.html",
+        isBlog: true
+    },
+    {
         name: "Luxembourg 2026 Christmas Stamps: The World's First DIY Embroiderable Stamps",
         year: "2026",
         country: "Luxembourg",
